@@ -1,0 +1,191 @@
+{
+  "kind": "collectionType",
+  "collectionName": "services",
+  "info": {
+    "singularName": "service",
+    "pluralName": "services",
+    "displayName": "service"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "service_Description_text": {
+      "type": "text"
+    },
+    "service_image": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "service_title": {
+      "type": "string"
+    },
+    "service_description": {
+      "type": "text"
+    },
+    "what_we_offer_title": {
+      "type": "string"
+    },
+    "what_we_offer_id1": {
+      "type": "string"
+    },
+    "what_we_offer_id2": {
+      "type": "string"
+    },
+    "what_we_offer_id3": {
+      "type": "string"
+    },
+    "what_we_offer_id4": {
+      "type": "string"
+    },
+    "what_we_offer_subtitle1": {
+      "type": "string"
+    },
+    "what_we_offer_subtitle2": {
+      "type": "string"
+    },
+    "what_we_offer_subtitle3": {
+      "type": "string"
+    },
+    "what_we_offer_subtitle4": {
+      "type": "string"
+    },
+    "what_we_offer_description1": {
+      "type": "text"
+    },
+    "what_we_offer_description2": {
+      "type": "text"
+    },
+    "what_we_offer_description3": {
+      "type": "text"
+    },
+    "what_we_offer_description4": {
+      "type": "text"
+    },
+    "what_we_offer_points_1_1": {
+      "type": "string"
+    },
+    "what_we_offer_points_1_2": {
+      "type": "string"
+    },
+    "what_we_offer_points_1_3": {
+      "type": "string"
+    },
+    "what_we_offer_points_2_1": {
+      "type": "string"
+    },
+    "what_we_offer_points_2_2": {
+      "type": "string"
+    },
+    "what_we_offer_points_2_3": {
+      "type": "string"
+    },
+    "what_we_offer_points_3_1": {
+      "type": "string"
+    },
+    "what_we_offer_points_3_2": {
+      "type": "string"
+    },
+    "what_we_offer_points_3_3": {
+      "type": "string"
+    },
+    "what_we_offer_points_4_1": {
+      "type": "string"
+    },
+    "what_we_offer_points_4_2": {
+      "type": "string"
+    },
+    "what_we_offer_points_4_3": {
+      "type": "string"
+    },
+    "what_we_offer_img1": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "what_we_offer_img2": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "what_we_offer_img3": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "what_we_offer_img4": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "what_we_offer_icon1": {
+      "type": "string"
+    },
+    "what_we_offer_icon2": {
+      "type": "string"
+    },
+    "what_we_offer_icon3": {
+      "type": "string"
+    },
+    "what_we_offer_icon4": {
+      "type": "string"
+    },
+    "difference_title": {
+      "type": "string"
+    },
+    "difference_point1": {
+      "type": "string"
+    },
+    "difference_point2": {
+      "type": "string"
+    },
+    "difference_point3": {
+      "type": "string"
+    },
+    "difference_point4": {
+      "type": "string"
+    },
+    "approach_title": {
+      "type": "string"
+    },
+    "approach_point1": {
+      "type": "string"
+    },
+    "approach_point2": {
+      "type": "string"
+    },
+    "approach_point3": {
+      "type": "string"
+    },
+    "approach_point4": {
+      "type": "string"
+    }
+  }
+}

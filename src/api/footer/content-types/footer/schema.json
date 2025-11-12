@@ -1,0 +1,64 @@
+{
+  "kind": "collectionType",
+  "collectionName": "footers",
+  "info": {
+    "singularName": "footer",
+    "pluralName": "footers",
+    "displayName": "footer"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "footer_subtittle1": {
+      "type": "string"
+    },
+    "footer_subtittle1_1": {
+      "type": "string"
+    },
+    "footer_subtittle1_2": {
+      "type": "string"
+    },
+    "footer_subtittle1_3": {
+      "type": "string"
+    },
+    "footer_subtittle1_4": {
+      "type": "string"
+    },
+    "footer_subtittle1_5": {
+      "type": "string"
+    },
+    "footer_subtittle2": {
+      "type": "string"
+    },
+    "footer_subtittle2_1": {
+      "type": "string"
+    },
+    "footer_subtittle2_2": {
+      "type": "string"
+    },
+    "footer_subtittle2_3": {
+      "type": "string"
+    },
+    "footer_subtittle2_4": {
+      "type": "string"
+    },
+    "footer_subtittle2_5": {
+      "type": "string"
+    },
+    "footer_contact": {
+      "type": "string"
+    },
+    "footer_gemimage": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  }
+}

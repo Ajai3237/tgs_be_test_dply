@@ -1,0 +1,113 @@
+{
+  "kind": "collectionType",
+  "collectionName": "about_uses",
+  "info": {
+    "singularName": "about-us",
+    "pluralName": "about-uses",
+    "displayName": "about us"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "image": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "about_benner_text": {
+      "type": "string"
+    },
+    "about_benner_descriptions": {
+      "type": "text"
+    },
+    "what_we_are_title1": {
+      "type": "string"
+    },
+    "what_we_are_descriptios1": {
+      "type": "string"
+    },
+    "what_we_are_title2": {
+      "type": "string"
+    },
+    "what_we_are_descriptios2": {
+      "type": "text"
+    },
+    "what_we_are_title3": {
+      "type": "string"
+    },
+    "what_we_are_descriptios3": {
+      "type": "string"
+    },
+    "what_we_are_title4": {
+      "type": "string"
+    },
+    "what_we_are_descriptios4": {
+      "type": "text"
+    },
+    "what_we_are_title5": {
+      "type": "string"
+    },
+    "what_we_are_descriptios5": {
+      "type": "text"
+    },
+    "what_we_are_title6": {
+      "type": "string"
+    },
+    "what_we_are_descriptios6": {
+      "type": "text"
+    },
+    "vision_title": {
+      "type": "string"
+    },
+    "misstion_title": {
+      "type": "string"
+    },
+    "vision_poin1": {
+      "type": "text"
+    },
+    "vision_poin2": {
+      "type": "string"
+    },
+    "vision_poin3": {
+      "type": "string"
+    },
+    "vision_poin4": {
+      "type": "string"
+    },
+    "misstion_point1": {
+      "type": "text"
+    },
+    "misstion_point2": {
+      "type": "string"
+    },
+    "misstion_point3": {
+      "type": "string"
+    },
+    "misstion_point4": {
+      "type": "string"
+    },
+    "second_image": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "second_descriptions": {
+      "type": "text"
+    },
+    "what_we_are_mailtitle": {
+      "type": "string"
+    }
+  }
+}

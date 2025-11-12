@@ -1,0 +1,101 @@
+{
+  "kind": "collectionType",
+  "collectionName": "careers",
+  "info": {
+    "singularName": "career",
+    "pluralName": "careers",
+    "displayName": "career"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "career_mail": {
+      "type": "email"
+    },
+    "career_banner_img": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "career_banner_text": {
+      "type": "string"
+    },
+    "career_banner_description": {
+      "type": "text"
+    },
+    "join_team_title": {
+      "type": "string"
+    },
+    "join_team_description": {
+      "type": "text"
+    },
+    "join_team_details_title1": {
+      "type": "string"
+    },
+    "join_team_details_title2": {
+      "type": "string"
+    },
+    "join_team_details_title3": {
+      "type": "string"
+    },
+    "join_team_details_title4": {
+      "type": "string"
+    },
+    "join_team_details_descriptions1": {
+      "type": "text"
+    },
+    "join_team_details_descriptions2": {
+      "type": "text"
+    },
+    "join_team_details_descriptions3": {
+      "type": "text"
+    },
+    "join_team_details_descriptions4": {
+      "type": "text"
+    },
+    "build_career_title": {
+      "type": "string"
+    },
+    "build_career_Rdescription": {
+      "type": "text"
+    },
+    "build_career_Ldescription": {
+      "type": "text"
+    },
+    "build_career_card1Title": {
+      "type": "string"
+    },
+    "build_career_card2Title": {
+      "type": "string"
+    },
+    "build_career_card3Title": {
+      "type": "string"
+    },
+    "build_career_card1TDescription": {
+      "type": "text"
+    },
+    "build_career_card2TDescription": {
+      "type": "text"
+    },
+    "build_career_card3TDescription": {
+      "type": "text"
+    },
+    "build_career_image": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  }
+}

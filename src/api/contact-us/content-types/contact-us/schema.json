@@ -1,0 +1,114 @@
+{
+  "kind": "collectionType",
+  "collectionName": "contact_uses",
+  "info": {
+    "singularName": "contact-us",
+    "pluralName": "contact-uses",
+    "displayName": "contact_us"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "contact_us_banner_title": {
+      "type": "string"
+    },
+    "contact_us_banner_description": {
+      "type": "text"
+    },
+    "contact_us_enquiries_title": {
+      "type": "string"
+    },
+    "contact_us_enquiries1_title": {
+      "type": "string"
+    },
+    "contact_us_enquiries1_image": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "contact_us_enquiries1_description": {
+      "type": "text"
+    },
+    "contact_us_banner_img": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "contact_us_enqMail": {
+      "type": "string"
+    },
+    "contact_us_enqnumber": {
+      "type": "string"
+    },
+    "contact_us_enqlocation": {
+      "type": "string"
+    },
+    "contact_us_enqpalx_img": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "map_name1": {
+      "type": "string"
+    },
+    "map_name2": {
+      "type": "string"
+    },
+    "map_name3": {
+      "type": "string"
+    },
+    "map_name4": {
+      "type": "string"
+    },
+    "map_name5": {
+      "type": "string"
+    },
+    "map_url1": {
+      "type": "string"
+    },
+    "map_url2": {
+      "type": "string"
+    },
+    "map_url3": {
+      "type": "string"
+    },
+    "map_url4": {
+      "type": "string"
+    },
+    "map_url5": {
+      "type": "string"
+    },
+    "map_link1": {
+      "type": "string"
+    },
+    "map_link2": {
+      "type": "string"
+    },
+    "map_link3": {
+      "type": "string"
+    },
+    "map_link4": {
+      "type": "string"
+    },
+    "map_link5": {
+      "type": "string"
+    }
+  }
+}

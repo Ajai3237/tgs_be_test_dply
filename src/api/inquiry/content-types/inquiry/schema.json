@@ -1,0 +1,19 @@
+{
+  "collectionName": "inquiries",
+  "info": {
+    "singularName": "inquiry",
+    "pluralName": "inquiries",
+    "displayName": "Inquiry",
+    "description": "Contact form inquiries"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "attributes": {
+    "name": { "type": "string", "required": true },
+    "email": { "type": "email", "required": true },
+    "subject": { "type": "string" },
+    "message": { "type": "text", "required": true },
+    "status": { "type": "enumeration", "enum": ["new", "processed"], "default": "new" }
+  }
+}

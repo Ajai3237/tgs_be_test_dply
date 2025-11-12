@@ -1,0 +1,519 @@
+{
+  "kind": "collectionType",
+  "collectionName": "homes",
+  "info": {
+    "singularName": "home",
+    "pluralName": "homes",
+    "displayName": "home"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "home_media": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "title_1": {
+      "type": "string"
+    },
+    "second_title_1": {
+      "type": "string"
+    },
+    "subtitle_1": {
+      "type": "text"
+    },
+    "title_2": {
+      "type": "string"
+    },
+    "second_title_2": {
+      "type": "string"
+    },
+    "subtitle_2": {
+      "type": "string"
+    },
+    "title_3": {
+      "type": "string"
+    },
+    "second_title_3": {
+      "type": "string"
+    },
+    "subtitle_3": {
+      "type": "text"
+    },
+    "title_4": {
+      "type": "string"
+    },
+    "subtitle_4": {
+      "type": "string"
+    },
+    "second_title_4": {
+      "type": "string"
+    },
+    "title_5": {
+      "type": "string"
+    },
+    "second_title_5": {
+      "type": "string"
+    },
+    "subtitle_5": {
+      "type": "string"
+    },
+    "title_6": {
+      "type": "string"
+    },
+    "second_title_6": {
+      "type": "string"
+    },
+    "subtitle_6": {
+      "type": "string"
+    },
+    "title_7": {
+      "type": "string"
+    },
+    "second_title_7": {
+      "type": "string"
+    },
+    "subtitle_7": {
+      "type": "text"
+    },
+    "title_8": {
+      "type": "string"
+    },
+    "second_title_8": {
+      "type": "string"
+    },
+    "subtitle_8": {
+      "type": "text"
+    },
+    "title_9": {
+      "type": "string"
+    },
+    "second_title_9": {
+      "type": "string"
+    },
+    "subtitle_9": {
+      "type": "text"
+    },
+    "get_to_know": {
+      "type": "string"
+    },
+    "get_to_know_icon_1": {
+      "type": "string"
+    },
+    "get_to_know_title_1": {
+      "type": "string"
+    },
+    "get_to_know_description_1": {
+      "type": "text"
+    },
+    "get_to_know_icon_2": {
+      "type": "string"
+    },
+    "get_to_know_title_2": {
+      "type": "string"
+    },
+    "get_to_know_description_2": {
+      "type": "text"
+    },
+    "get_to_know_icon_3": {
+      "type": "string"
+    },
+    "get_to_know_title_3": {
+      "type": "string"
+    },
+    "get_to_know_description_3": {
+      "type": "text"
+    },
+    "get_to_know_icon_4": {
+      "type": "string"
+    },
+    "get_to_know_title_4": {
+      "type": "string"
+    },
+    "get_to_know_description_4": {
+      "type": "text"
+    },
+    "get_to_know_icon_5": {
+      "type": "string"
+    },
+    "get_to_know_title_5": {
+      "type": "string"
+    },
+    "get_to_know_description_5": {
+      "type": "text"
+    },
+    "get_to_know_icon_6": {
+      "type": "string"
+    },
+    "get_to_know_title_6": {
+      "type": "string"
+    },
+    "get_to_know_description_6": {
+      "type": "text"
+    },
+    "get_to_know_icon_7": {
+      "type": "string"
+    },
+    "get_to_know_title_7": {
+      "type": "string"
+    },
+    "get_to_know_description_7": {
+      "type": "text"
+    },
+    "get_to_know_icon_8": {
+      "type": "string"
+    },
+    "get_to_know_title_8": {
+      "type": "string"
+    },
+    "get_to_know_description_8": {
+      "type": "text"
+    },
+    "mobilityApplication": {
+      "type": "string"
+    },
+    "mobilityApplication_description": {
+      "type": "string"
+    },
+    "mobilityApplication_title1": {
+      "type": "string"
+    },
+    "mobilityApplication_content1": {
+      "type": "text"
+    },
+    "mobilityApplication_title2": {
+      "type": "string"
+    },
+    "mobilityApplication_content2": {
+      "type": "text"
+    },
+    "mobilityApplication_title3": {
+      "type": "string"
+    },
+    "mobilityApplication_content3": {
+      "type": "text"
+    },
+    "mission_vission": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "mission_visstion_titleText": {
+      "type": "string"
+    },
+    "mission_vission_description": {
+      "type": "text"
+    },
+    "whatWeDo": {
+      "type": "string"
+    },
+    "whatWeDo_description": {
+      "type": "text"
+    },
+    "whatWeDo_title_1": {
+      "type": "string"
+    },
+    "whatWeDo_content_1": {
+      "type": "text"
+    },
+    "whatWeDo_title_2": {
+      "type": "string"
+    },
+    "whatWeDo_content_2": {
+      "type": "text"
+    },
+    "whatWeDo_title_3": {
+      "type": "string"
+    },
+    "whatWeDo_content_3": {
+      "type": "text"
+    },
+    "whatWeDo_title_4": {
+      "type": "string"
+    },
+    "whatWeDo_content_4": {
+      "type": "string"
+    },
+    "client_title": {
+      "type": "string"
+    },
+    "client__description": {
+      "type": "text"
+    },
+    "clinet_image1": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "clinet_image2": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "clinet_image3": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "clinet_image4": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "clinet_image5": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "clinet_image6": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "clinet_image7": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "clinet_image8": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "clinet_image9": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "partner_title": {
+      "type": "string"
+    },
+    "partner_description": {
+      "type": "text"
+    },
+    "partner_image1": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "partner_image2": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "partner_image3": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "partner_image4": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "partner_image5": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "partner": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "Web_section": {
+      "type": "string"
+    },
+    "Web_section_description": {
+      "type": "text"
+    },
+    "Web_side_image": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "web_value1": {
+      "type": "integer"
+    },
+    "web_value2": {
+      "type": "integer"
+    },
+    "web_value3": {
+      "type": "integer"
+    },
+    "web_value4": {
+      "type": "integer"
+    },
+    "web_value5": {
+      "type": "integer"
+    },
+    "web_image1": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "web_image2": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "web_image3": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "web_image4": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "web_image5": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "contact_title": {
+      "type": "string"
+    },
+    "contact_description": {
+      "type": "text"
+    },
+    "contact_mail": {
+      "type": "email"
+    },
+    "contact_number": {
+      "type": "string"
+    },
+    "contact_locations": {
+      "type": "text"
+    },
+    "contact_img": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  }
+}
